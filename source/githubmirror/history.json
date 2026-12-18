@@ -168,9 +168,9 @@
     "tier": "TIER1_REALITY_VISION"
   },
   "dc35c787cb84f543": {
-    "latency": 393,
+    "latency": 86,
     "country": "UNKNOWN",
-    "time": 1797566317.328909,
+    "time": 1797615479.193918,
     "alive": true,
     "tier": "TIER1_REALITY_VISION"
   },
@@ -353,13 +353,6 @@
     "latency": 1725,
     "country": "UNKNOWN",
     "time": 1797595180.586156,
-    "alive": true,
-    "tier": "TIER1_REALITY_VISION"
-  },
-  "f907c273ecef116e": {
-    "latency": 813,
-    "country": "UNKNOWN",
-    "time": 1797439361.798316,
     "alive": true,
     "tier": "TIER1_REALITY_VISION"
   }
