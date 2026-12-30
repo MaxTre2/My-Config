@@ -56,9 +56,9 @@
     "tier": "TIER1_REALITY_VISION"
   },
   "a83d4c2d642845b4": {
-    "latency": 367,
+    "latency": 302,
     "country": "UNKNOWN",
-    "time": 1798554857.743635,
+    "time": 1798606760.008445,
     "alive": true,
     "tier": "TIER1_REALITY_VISION"
   },
@@ -294,9 +294,9 @@
     "tier": "TIER1_REALITY_VISION"
   },
   "daa3b778809b571d": {
-    "latency": 117,
+    "latency": 107,
     "country": "UNKNOWN",
-    "time": 1798554857.669731,
+    "time": 1798606759.819475,
     "alive": true,
     "tier": "TIER1_REALITY_VISION"
   },
@@ -398,13 +398,6 @@
     "alive": true,
     "tier": "TIER1_REALITY_VISION"
   },
-  "b4526a71714864ba": {
-    "latency": 340,
-    "country": "UNKNOWN",
-    "time": 1798433499.743533,
-    "alive": true,
-    "tier": "TIER1_REALITY_VISION"
-  },
   "8956e69a7857d318": {
     "latency": 177,
     "country": "UNKNOWN",
@@ -416,6 +409,20 @@
     "latency": 410,
     "country": "UNKNOWN",
     "time": 1798585566.546683,
+    "alive": true,
+    "tier": "TIER1_REALITY_VISION"
+  },
+  "66bc55498682f2f8": {
+    "latency": 285,
+    "country": "UNKNOWN",
+    "time": 1798606759.99648,
+    "alive": true,
+    "tier": "TIER1_REALITY_VISION"
+  },
+  "c9b1086b39792edb": {
+    "latency": 334,
+    "country": "UNKNOWN",
+    "time": 1798606760.046137,
     "alive": true,
     "tier": "TIER1_REALITY_VISION"
   }
